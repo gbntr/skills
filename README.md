@@ -1,6 +1,6 @@
 # Personal LLM Agent Skills Repository
 
-This repository is a Markdown-only library of reusable agent profiles, skills, prompts, examples, and behavior specifications for personal LLM agents.
+This repository is a Markdown-only library of reusable agent profiles, skills, prompts, examples, and shared behavior guides for personal LLM agents.
 
 It is tool-agnostic and can be used with ChatGPT, Claude, Codex, OpenCode, Cursor, and generic LLM agents.
 
@@ -12,7 +12,7 @@ GPT Knowledge = small runtime package for each GPT
 Agent instruction = behavior selector
 Skill file = procedural method
 Examples = calibration data
-Specs = system documentation
+Shared guides = reusable operating rules
 ```
 
 ## Agents
@@ -43,7 +43,7 @@ Do not upload the entire repository into one GPT. Upload only the common behavio
 
 ## Recommended Knowledge Loading Strategy
 
-Use `shared/knowledge-selection-guide.md` and `specs/knowledge-loading-spec.md` before creating a GPT. They list the exact recommended files for each agent.
+Use `shared/knowledge-selection-guide.md` before creating a GPT. Use `shared/skill-index.md` to understand optional skills without loading the entire repository.
 
 ## Prompts
 

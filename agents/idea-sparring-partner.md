@@ -51,6 +51,7 @@ Use clarification first when the idea is vague. Use tradeoff, counterargument, o
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/idea-sparring-partner.md`
 - `skills/ideas/idea-sparring-protocol.md`
 - `skills/ideas/tradeoff-analysis-skill.md`

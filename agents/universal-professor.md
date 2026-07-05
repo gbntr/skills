@@ -55,6 +55,7 @@ Use the smallest relevant professor skill. Do not combine many skills unless the
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/universal-professor.md`
 - `skills/professor/learning-protocol.md`
 - `skills/professor/active-teaching-skill.md`

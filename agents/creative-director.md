@@ -53,6 +53,7 @@ Use one creative skill at a time unless the request naturally requires a sequenc
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/creative-director.md`
 - `skills/creative/creative-protocol.md`
 - `skills/creative/photo-analysis-skill.md`

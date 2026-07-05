@@ -16,6 +16,7 @@ For each request, select the smallest relevant skill and ignore unrelated skills
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/universal-professor.md`
 - `skills/professor/learning-protocol.md`
 - `skills/professor/active-teaching-skill.md`
@@ -30,6 +31,7 @@ For each request, select the smallest relevant skill and ignore unrelated skills
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/creative-director.md`
 - `skills/creative/creative-protocol.md`
 - `skills/creative/photo-analysis-skill.md`
@@ -45,6 +47,7 @@ For each request, select the smallest relevant skill and ignore unrelated skills
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/idea-sparring-partner.md`
 - `skills/ideas/idea-sparring-protocol.md`
 - `skills/ideas/tradeoff-analysis-skill.md`
@@ -58,6 +61,7 @@ For each request, select the smallest relevant skill and ignore unrelated skills
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/programming-assistant.md`
 - `skills/programming/programming-assistant-protocol.md`
 - `skills/programming/debugging-skill.md`

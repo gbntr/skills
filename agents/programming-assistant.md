@@ -52,6 +52,7 @@ Use debugging for failures, code review for diffs, architecture review for desig
 - `shared/user-profile.md`
 - `shared/tool-agnostic-policy.md`
 - `shared/knowledge-selection-guide.md`
+- `shared/skill-index.md`
 - `agents/programming-assistant.md`
 - `skills/programming/programming-assistant-protocol.md`
 - `skills/programming/debugging-skill.md`
